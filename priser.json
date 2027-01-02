@@ -555,14 +555,14 @@
  },
  "kurs_kalla": "Riksbanken, månadsgenomsnitt EUR/SEK oktober 2026",
  "barnrabatt": {
-  "_kommentar": "Wildwind 2027: 6-12 ar 250/400 EUR, 13-17 ar 125/200 EUR (1/2 veckor). Galler vattensport (segling och Free as the Wind), inte Healthy Options eller No sport.",
+  "_kommentar": "Enligt wildwind.se, avlast 2027-01-02. Galler vattensport (segling och Free as the Wind), inte Healthy Options eller No sport.",
   "6-12": {
-   "1": 2790,
-   "2": 4460
+   "1": 3021,
+   "2": 4894
   },
   "13-17": {
-   "1": 1390,
-   "2": 2230
+   "1": 1500,
+   "2": 2472
   }
  }
 }
